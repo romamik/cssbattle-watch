@@ -1,0 +1,26 @@
+{
+  "name": "cssbattle-watch",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/watch.js",
+    "dev": "node --watch-path=./src src/watch.ts"
+  },
+  "dependencies": {
+    "chokidar": "^5.0.0",
+    "puppeteer": "^24.35.0"
+  },
+  "devDependencies": {
+    "@tsconfig/node24": "^24.0.3",
+    "@tsconfig/strictest": "^2.0.8",
+    "@types/node": "^25.0.6",
+    "prettier": "^3.7.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,1 @@
+I use this script to explore cssbattle code in the IDE. It watches the "html/*.html" directory for changes and renders the "html/index.html" contents into the "screenshots/screenshot.png" file using the window size of 400x300 pixels.
